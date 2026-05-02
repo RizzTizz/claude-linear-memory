@@ -1,0 +1,6 @@
+#!/usr/bin/env bash
+# Thin shell wrapper that execs the Node entrypoint with the plugin root on env.
+# All real logic lives in src/cli.js (plain Node, no build step, no dependencies).
+set -e
+PLUGIN_ROOT="${CLAUDE_PLUGIN_ROOT:-$(cd "$(dirname "$0")/.." && pwd)}"
+exec node "$PLUGIN_ROOT/src/cli.js" "$@"

@@ -1,0 +1,6 @@
+{
+  "name": "claude-linear-memory",
+  "description": "Sync Claude Code per-project memory to a Linear workspace. One Linear Issue per memory; pulls on session start, pushes on stop. OAuth via PKCE — no hosted infrastructure required.",
+  "version": "0.1.0",
+  "author": "rizztizz"
+}
